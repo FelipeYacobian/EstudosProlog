@@ -1,0 +1,1 @@
+inserirInicio(Elem, Cauda, [Elem|Cauda]).
